@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400,600" />
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/templatemo-style.css" />
+    <title>Mini Project</title>
+  </head>
+  <body>
+    
+    <section id="tmWelcome" class="parallax-window" data-parallax="scroll" data-image-src="img/mini-profile-bg-01.jpg">
+      <div class="container-fluid tm-brand-container-outer">
+        <div class="row">
+          <div class="col-12">
+            <div class="ml-auto mr-0 tm-bg-black-transparent text-white tm-brand-container-inner">
+              <div class="tm-brand-container text-center">
+                <h1 class="tm-brand-name">Mini Project</h1>
+                <p class="tm-brand-description mb-0">Using Bootstrap</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tm-bg-white-transparent tm-welcome-container">
+        <div class="container-fluid">
+          <div class="row h-100">
+            <div class="col-md-7 tm-welcome-left-col">
+              <div class="tm-welcome-left">
+                <h2 class="tm-welcome-title">Welcome to my Mini Project</h2>
+                <p class="pb-0">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Autem laudantium facilis maiores hic, perferendis laboriosam quasi? Dignissimos, soluta tempora, eaque ut reiciendis consectetur rerum sequi architecto optio officiis doloribus iste.</p>
+              </div>
+            </div>
+            <div class="col-md-5">
+              <div class="tm-welcome-right">
+                <i class="fas fa-4x fa-address-card p-3 tm-welcome-icon"></i>
+                <p class="mb-0">Lorem ipsum dolor sit amet consectetur adipisicing elit...</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tmPortfolio">
+      <div class="container-fluid">
+        <div class="row">
+          <div class="col-12">
+            <div class="tm-portfolio-item">
+              <div class="tm-portfolio-description text-center">
+                <img src="img/fashion_house.png" class="img-fluid mx-auto d-block" alt="fashion_house">
+                <h3 class="tm-text-green">Fashion E-commerce Website<span class="tm-title-small">(2025)</span></h3>
+                <p>A stylish and responsive online store for fashion products. Made with HTML, CSS, JavaScript, and Bootstrap. Includes product showcase, clean layout, and contact form.</p>
+              </div>
+            </div>
+            <div class="tm-portfolio-description text-center">
+              <img src="img/bike_project.png" class="img-fluid mx-auto d-block" alt="bike_project">
+              <h3 class="tm-text-green">Bike Center Website<span class="tm-title-small">(2025)</span></h3>
+              <p>A modern, responsive website for showcasing and selling bikes online. Built using HTML, CSS, JavaScript, and Bootstrap, it includes product listings, specifications, image galleries, and a contact form — ideal for bike dealers and service centers.</p>
+            </div>
+            <div class="tm-portfolio-description text-center">
+              <img src="img/gallary_project.png" class="img-fluid mx-auto d-block" alt="gallery_project">
+              <h3 class="tm-text-green">Photo Gallery Website<span class="tm-title-small">(2025)</span></h3>
+              <p>A responsive photo gallery website built using HTML, CSS, JavaScript, and Bootstrap. It displays images in a clean, user-friendly layout.</p>
+            </div>
+            <div class="tm-portfolio-description text-center">
+              <img src="img/mini_project.png" class="img-fluid mx-auto d-block" alt="mini_project">
+              <h3 class="tm-text-green">Mini Project Website<span class="tm-title-small">(2025)</span></h3>
+              <p>A portfolio website that includes all my mini projects like the Bike Center, Fashion E-commerce, and Photo Gallery. Built using HTML, CSS, JavaScript, and Bootstrap with a clean and responsive design.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    </section> <!-- End Welcome section -->
+
+
+<footer class="bg-dark text-white pt-4 pb-3">
+  <div class="container">
+    <div class="row text-center text-md-left">
+      <div class="col-md-4">
+        <h5>About Project</h5>
+        <p>This website is a mini portfolio using Bootstrap and HTML/CSS.</p>
+      </div>
+      <div class="col-md-4">
+        <h5>Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="#tmWelcome" class="text-white">Home</a></li>
+          <li><a href="#tmPortfolio" class="text-white">Portfolio</a></li>
+          <li><a href="#tmContact" class="text-white">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4">
+        <h5>Contact</h5>
+        <p>Email: your@email.com</p>
+        <div>
+          <a href="#" class="text-white me-2"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="text-white me-2"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="text-white me-2"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+    <hr class="bg-white" />
+    <div class="text-center">&copy; 2025 Vishakha | All Rights Reserved.</div>
+  </div>
+</footer>
+
+
+    <!-- Scripts -->
+    <script src="js/jquery.min.js"></script>
+    <script src="js/parallax.min.js"></script>
+    <script>
+      function detectMsBrowser() {
+        var using_ms_browser =
+          navigator.appName == "Microsoft Internet Explorer" ||
+          (navigator.appName == "Netscape" && navigator.appVersion.indexOf("Edge") > -1) ||
+          (navigator.appName == "Netscape" && navigator.appVersion.indexOf("Trident") > -1);
+
+        if (using_ms_browser) {
+          alert("Please use Chrome or Firefox for the best browsing experience!");
+        }
+      }
+
+      function setBrandMarginTop() {
+        var bottomContainerHeight = $(".tm-welcome-container").height();
+        $(".tm-brand-container-outer").css({ "margin-top": -bottomContainerHeight + "px" });
+      }
+
+      $(function () {
+        setBrandMarginTop();
+        detectMsBrowser();
+        $(window).resize(function () {
+          setBrandMarginTop();
+        });
+      });
+    </script>
+  </body>
+</html>
